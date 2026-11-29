@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R/ih8hiC32F/T3rNnvo2IK/XH53aKDynZnEk7N/UDpg=' 'sha256-rbTaSdDD+Sd+K8IZ66VS79bdI78bN8AwXXyN0/lD5fY=' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' data: blob: https://*.peerjs.com wss://*.peerjs.com stun: turn:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-a5K1KLZQzevLMVe7CCklihceXyUBCPN3E/roJvLy/zc=' 'sha256-rbTaSdDD+Sd+K8IZ66VS79bdI78bN8AwXXyN0/lD5fY=' 'self' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' data: blob: https://*.peerjs.com wss://*.peerjs.com stun: turn:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -9995,8 +9995,8 @@ if(MATCH.state==='paused')resumeGame();}
 function nsLoGo(){const lo=NSU.lo;if(!lo)return;if(lo.mode==='join'){if(NET.role!=='client'||NET.phase==='lobby'){NSU.lo=null;nsMenuRender();return;}
 NSU.lo=null;nsMenuRender();netJoinRunning();return;}
 NSU.lo=null;menuLaunch({online:false,map:'night',deploy:()=>startMatch()});}
-const NSB={data:null,props:null,root:null,error:'',colliders:0,markers:[],doors:[],audit:null};{const base=nsMapPreload;function applyLayout(){const layout=NSB.data.layout;if(nsIsTestmap()){layout.players=[[-2.46,18.06],[-1.73,19.15],[-1.01,18.06],[-0.28,19.15]];layout.enemySpawns=[];layout.doors=[];layout.rooms=[{id:'arrival',name:'DECON',bounds:[-4.94,15.9,0.4,21.22],center:[-2.27,18.56]},{id:'control_hub',name:'DECON',bounds:[-4.94,15.9,0.4,21.22],center:[-2.27,18.56]},{id:'medbay',name:'MED BAY',bounds:[-8.3,3.59,8.06,15.95],center:[-0.12,9.77]},{id:'lower',name:'LOWER DECON',bounds:[-3.87,-4.35,4.78,3.59],center:[0.46,-0.38]},{id:'medical',name:'MED BAY',bounds:[-8.3,3.59,8.06,15.95],center:[-0.12,9.77]},{id:'armory',name:'WORKSHOP',bounds:[15.04,-23.92,24.66,-14.82],center:[19.85,-19.37]},{id:'security',name:'COMMS',bounds:[-4.49,-24.01,3.69,-15.24],center:[-0.4,-19.62]},{id:'maintenance',name:'GENERATOR',bounds:[35.47,-42.78,44.73,-34.04],center:[40.1,-38.41]},];}
-NS.map.rooms=layout.rooms.map(r=>[r.center[0],0,r.center[1],r.id]);NS.map.spawnA=[layout.players[0][0],0,layout.players[0][1]];MAP_DEFS.night.spawns=layout.players;MAP_DEFS.night.poi=NS.map.rooms.map(r=>[r[0],r[1],r[2],'M']);MAP_DEFS.night.zones=layout.rooms.map(r=>[r.name,...r.bounds]);MAPS[0].name=nsIsTestmap()?'Facility':'Compact Bunker';MAPS[0].desc=nsIsTestmap()?'Start the generator in the spawn room. The blast doors slide shut until you open them.':'Eight rooms, placed props. Sector doors start closed. Start the generator, then a door button.';}
+const NSB={data:null,props:null,root:null,error:'',colliders:0,markers:[],doors:[],audit:null};{const base=nsMapPreload;function applyLayout(){const layout=NSB.data.layout;if(nsIsTestmap()){layout.players=[[40.1,-40.2],[40.9,-39.8],[39.3,-39.8],[40.1,-39.4]];layout.enemySpawns=[];layout.doors=[];layout.rooms=[{id:'arrival',name:'GENERATOR',bounds:[35.47,-42.78,44.73,-34.04],center:[40.1,-38.41]},{id:'control_hub',name:'DECON',bounds:[-4.94,15.9,0.4,21.22],center:[-2.27,18.56]},{id:'medbay',name:'MED BAY',bounds:[-8.3,3.59,8.06,15.95],center:[-0.12,9.77]},{id:'lower',name:'LOWER DECON',bounds:[-3.87,-4.35,4.78,3.59],center:[0.46,-0.38]},{id:'medical',name:'MED BAY',bounds:[-8.3,3.59,8.06,15.95],center:[-0.12,9.77]},{id:'armory',name:'WORKSHOP',bounds:[15.04,-23.92,24.66,-14.82],center:[19.85,-19.37]},{id:'security',name:'COMMS',bounds:[-4.49,-24.01,3.69,-15.24],center:[-0.4,-19.62]},{id:'maintenance',name:'GENERATOR',bounds:[35.47,-42.78,44.73,-34.04],center:[40.1,-38.41]},];}
+NS.map.rooms=layout.rooms.map(r=>[r.center[0],0,r.center[1],r.id]);NS.map.spawnA=[layout.players[0][0],0,layout.players[0][1]];NS.map.spawnB=[layout.players[1][0],0,layout.players[1][1]];MAP_DEFS.night.spawns=layout.players;MAP_DEFS.night.poi=NS.map.rooms.map(r=>[r[0],r[1],r[2],'M']);MAP_DEFS.night.zones=layout.rooms.map(r=>[r.name,...r.bounds]);MAPS[0].name=nsIsTestmap()?'Facility':'Compact Bunker';MAPS[0].desc=nsIsTestmap()?'Start the generator in the spawn room. The blast doors slide shut until you open them.':'Eight rooms, placed props. Sector doors start closed. Start the generator, then a door button.';}
 nsMapPreload=async function(){await base();if(!nsIsBunker())return;if(NSB.data){applyLayout();return;}
 if(NSB.error)return;try{const get=async(name,binary)=>{if(!NS_MAPFILES[name])throw new Error('Missing bunker asset: '+name);const r=await fetch('maps/'+name+'?v='+NS_MAPFILES[name]);if(!r.ok)throw new Error(name+': HTTP '+r.status);return binary?r.arrayBuffer():r.json();};const pack={layout:'bunker-layout.json',meta:'bunker-props.json',glb:'bunker-props.glb'};const[layout,meta,buf]=await Promise.all([get(pack.layout),get(pack.meta),get(pack.glb,true)]);if(!layout.rooms||layout.rooms.length!==8)throw new Error('Unexpected bunker manifest');if(meta.instances.length<29)throw new Error('Unexpected bunker manifest');const gltf=await nsGltfParse(buf);for(const p of meta.instances)if(!gltf.scene.getObjectByName(p.exportNode))throw new Error('Missing prop: '+p.id);NSB.props=gltf.scene;NSB.data={layout,meta};applyLayout();}catch(e){NSB.error=e.message||String(e);console.error('[Night Survival] bunker dressing unavailable: '+NSB.error);}};}
 function nsBunkerCollider(bounds,id){const a=bounds.min,b=bounds.max;if(![a.x,a.y,a.z,b.x,b.y,b.z].every(Number.isFinite)||b.x-a.x<.005||b.z-a.z<.005||b.y-a.y<.005)return;const c={x0:a.x,x1:b.x,y0:a.y,y1:b.y,z0:a.z,z1:b.z,m:'metal',ray:false,bunkerProp:id};COL.push(c);NSB.colliders++;if(b.y-a.y>1.2)OCC.push({...c,k:1});}
@@ -10261,7 +10261,7 @@ for(const o of old)if(o.parent)o.parent.remove(o)
 if(typeof nsIsTestmap==='function'&&nsIsTestmap()){NSDOOR_POWER[0].x=-3.6
 NSDOOR_POWER[0].z=18.4
 NSDOOR_POWER[1].x=40.1
-NSDOOR_POWER[1].z=-41.98
+NSDOOR_POWER[1].z=-40.5
 NSDOOR.genAt=new V3(40.1,1.1,-41.98)}
 for(const R of nsDoorSpecList()){if(typeof nsIsTestmap==='function'&&nsIsTestmap())nsDoorFit(R)
 const room=nsDoorRoom(R.roomId||R.id)
@@ -10775,7 +10775,7 @@ NSDOOR.medPts=pts.length?pts:nsDoorArrivalPts()
 return NSDOOR.medPts}
 function nsDoorStartPts(){if(NSDOOR.startPts&&NSDOOR.startPts.length)return NSDOOR.startPts
 const out=[]
-const room=nsDoorRoom('arrival')||nsDoorRoom('control_hub')
+const room=nsDoorRoom('arrival')||nsDoorRoom('maintenance')||nsDoorRoom('control_hub')
 const nav=room?nsDoorPoints(room):[]
 for(const p of nav)out.push(p)
 if(out.length<4){const players=(NSB.data&&NSB.data.layout&&NSB.data.layout.players)||[]
@@ -11133,7 +11133,7 @@ function nsDoorPopulate(){if(typeof nsNightClassic==='function'&&nsNightClassic(
 if(!NSZ.pool||!NSZ.pool.length)return 0
 const g=(typeof nsNightCfg==='function')?nsNightCfg().dormant:4
 const cap=32
-const startSkip={arrival:1,control_hub:1}
+const startSkip={arrival:1,control_hub:1,maintenance:1}
 const areas=[]
 const halls=nsHallPoints()
 if(halls.length)areas.push({id:'hall',points:halls,n:14})
@@ -11238,7 +11238,7 @@ if(typeof m.x==='number'&&typeof m.z==='number')nsDoorUse(m.x,m.z,e||PL.ent)}
 function nsDoorWakeRooms(){if(typeof nsIsTestmap!=='function'||!nsIsTestmap())return
 const who=nszPlayers()
 for(const s of NSDOOR.sectors){if(s.open||s.reserve<=0||!s.room||!s.room.bounds)continue
-if(s.id==='medbay'||s.id==='lower'||s.id==='control_hub')continue
+if(s.id==='medbay'||s.id==='lower'||s.id==='control_hub'||s.id==='maintenance')continue
 const[x0,z0,x1,z1]=s.room.bounds
 if(!who.some(e=>e.alive&&e.pos.x>=x0&&e.pos.x<=x1&&e.pos.z>=z0&&e.pos.z<=z1))continue
 s.open=true
@@ -11333,7 +11333,7 @@ NSDOOR.siege++
 NSDOOR.hold='fight'
 NS.phase='hold'
 nsDoorSay(test?'THE START · INFECTED POURING OUT':(cams?'CAMERAS · INFECTED AT THE START':'INFECTED COMING FROM THE START'),'enemy',3.5)
-if(typeof sfxAt==='function')sfxAt('s_metal',test?new V3(-2.46,1.2,18.06):new V3(-56,1.2,0),.9,{ref:14,roll:.7})
+if(typeof sfxAt==='function')sfxAt('s_metal',test?new V3(40.1,1.2,-40.2):new V3(-56,1.2,0),.9,{ref:14,roll:.7})
 if(typeof sfxUi==='function')sfxUi('notify')}
 function nsDoorSiegeLive(){let n=0
 for(const z of NSZ.pool)if(z.alive&&z.nsDoor==='arrival')n++
@@ -11596,6 +11596,10 @@ function nsTerminalError(error,bootFailure=false){if(NS_TERMINAL.error)NS_TERMIN
 finally{observer.disconnect();}};}
 {const original=menuLoading;menuLoading=async function(F){const controller=new AbortController();NS_TERMINAL.controller=controller;const show=()=>ZombaeTerminal.setStatus(($('mlMsg').textContent||'CONNECTING')+' // '+Math.round(MAPL.p*100)+'%');MAPL.subs.add(show);const observer=new MutationObserver(show);observer.observe($('mlMsg'),{childList:true,subtree:true,characterData:true});const load=original(F).then(ok=>{if(!ok){if(UI.flow!==F)throw new DOMException('Deployment cancelled','AbortError');throw new Error($('mlMsg').textContent||'Facility connection failed');}});const watch=setInterval(()=>{if(UI.flow!==F)controller.abort();else if(F.online&&netGo())ZombaeTerminal.skip();},50);try{await ZombaeTerminal.show({kind:NS_TERMINAL.deployed?'random':'first',loadPromise:load,signal:controller.signal});if(UI.flow!==F)return false;NS_TERMINAL.deployed=true;return true;}catch(error){if(error.name!=='AbortError'&&UI.flow===F)nsTerminalError(error);return false;}finally{clearInterval(watch);observer.disconnect();MAPL.subs.delete(show);if(NS_TERMINAL.controller===controller)NS_TERMINAL.controller=null;}};}
 if(!window.WebGLRenderingContext)$('loadMsg').textContent=_t('WebGL est indisponible sur ce navigateur.');else if(!pwaGate(boot))boot();
+
+window.__nsDebug=function(){try{const e=PL&&PL.ent;const doors=(typeof NSDOOR!=='undefined'&&NSDOOR.doors||[]).map(d=>({id:d.id,name:d.name,open:!!d.open,swing:+d.swing||0,x:d.x,z:d.z,colY0:d.col&&d.col.y0,colY1:d.col&&d.col.y1}));return{pos:e&&e.pos?[+e.pos.x,+e.pos.y,+e.pos.z]:null,alive:!!(e&&e.alive),power:!!(NSDOOR&&NSDOOR.power),on:!!(NSDOOR&&NSDOOR.on),prompt:NSDOOR&&NSDOOR.prompt||'',hold:NSDOOR&&NSDOOR.hold||'',state:MATCH&&MATCH.state,playHold:typeof playHold==='function'&&playHold(),spawnA:NS.map&&NS.map.spawnA,powerPts:(typeof NSDOOR_POWER!=='undefined')&&NSDOOR_POWER.map(p=>({id:p.id,name:p.name,x:p.x,z:p.z})),doors:doors,isTest:typeof nsIsTestmap==='function'&&nsIsTestmap(),auth:typeof nsAuth==='function'&&nsAuth()};}catch(err){return{error:String(err)}}};
+window.__nsUse=function(){const e=PL&&PL.ent;if(!e||!e.pos)return'no player';if(typeof nsDoorUse==='function')nsDoorUse(e.pos.x,e.pos.z,e);return window.__nsDebug();};
+window.__nsOpenDoor=function(id){const d=NSDOOR.doors.find(x=>x.id===id||x.name===id);if(!d)return'no door '+id;if(typeof nsDoorOpen==='function')nsDoorOpen(d);return window.__nsDebug();};
 </script>
 <!-- Vercel Web Analytics (sans dépendance : le script est servi par Vercel, il échoue sans bruit hors ligne ou en fichier local) -->
 <script>
